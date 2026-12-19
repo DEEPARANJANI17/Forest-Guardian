@@ -232,6 +232,13 @@ function startLevel(idx) {
   updateHUD();
 }
 
+function saveBestScore() {
+  if (score > bestScore) {
+    bestScore = score;
+    localStorage.setItem("forestGuardianBestScore", String(bestScore));
+  }
+}
+
 function showOverlay(title, subtitle, instructions, buttonText) {
   overlayTitle.textContent = title;
   overlaySubtitle.textContent = subtitle;
