@@ -494,30 +494,7 @@ function drawBackground() {
 }
 
 function draw() {
-  // Forest ground
-  ctx.fillStyle = "#0e2215";
-  ctx.fillRect(0, 0, W, H);
-
-  // Subtle grid
-  ctx.strokeStyle = "#153220";
-  ctx.lineWidth = 1;
-  for (let x = 0; x < W; x += 40) {
-    ctx.beginPath();
-    ctx.moveTo(x, 0);
-    ctx.lineTo(x, H);
-    ctx.stroke();
-  }
-  for (let y = 0; y < H; y += 40) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(W, y);
-    ctx.stroke();
-  }
-
-  // Border
-  ctx.strokeStyle = "#265438";
-  ctx.lineWidth = 12;
-  ctx.strokeRect(6, 6, W - 12, H - 12);
+  drawBackground();
 
   // Water springs
   drawSprings();
