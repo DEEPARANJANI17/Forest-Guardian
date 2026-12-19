@@ -442,21 +442,7 @@ function draw() {
   ctx.strokeRect(6, 6, W - 12, H - 12);
 
   // Water springs
-  for (const s of springs) {
-    ctx.beginPath();
-    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-    ctx.fillStyle = s.restored ? "#38bdf8" : "#475569";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = s.restored ? "#bae6fd" : "#94a3b8";
-    ctx.stroke();
-
-    // Inner water ripple
-    ctx.beginPath();
-    ctx.arc(s.x, s.y, s.r * 0.45, 0, Math.PI * 2);
-    ctx.fillStyle = s.restored ? "#e0f2fe" : "#64748b";
-    ctx.fill();
-  }
+  drawSprings();
 
   // Tree spots
   for (const t of trees) {
