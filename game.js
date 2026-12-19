@@ -266,10 +266,7 @@ function update(dt) {
     if (timeLeft <= 0) {
       timeLeft = 0;
       state = "game_over";
-      if (score > bestScore) {
-        bestScore = score;
-        localStorage.setItem("forestGuardianBestScore", String(bestScore));
-      }
+      saveBestScore();
       showOverlay(
         "Time Ran Out!",
         `Score: ${score} (Best: ${bestScore})`,
@@ -365,10 +362,7 @@ function update(dt) {
     score += 120 * (currentLevelIndex + 1);
     if (currentLevelIndex + 1 >= LEVELS.length) {
       state = "game_win";
-      if (score > bestScore) {
-        bestScore = score;
-        localStorage.setItem("forestGuardianBestScore", String(bestScore));
-      }
+      saveBestScore();
       showOverlay(
         "Forest Saved!",
         `Final Score: ${score} (Best: ${bestScore})`,
