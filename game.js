@@ -501,25 +501,8 @@ function draw() {
   // Moving blockers
   drawBlockers();
 
-  // Player aura
-  const pGrad = ctx.createRadialGradient(player.x, player.y, 4, player.x, player.y, 55);
-  pGrad.addColorStop(0, "rgba(253, 224, 71, 0.25)");
-  pGrad.addColorStop(1, "rgba(253, 224, 71, 0)");
-  ctx.fillStyle = pGrad;
-  ctx.beginPath();
-  ctx.arc(player.x, player.y, 55, 0, Math.PI * 2);
-  ctx.fill();
-
   // Player
-  if (invulnTimer <= 0 || Math.floor(invulnTimer * 10) % 2 === 0) {
-    ctx.beginPath();
-    ctx.arc(player.x, player.y, player.r, 0, Math.PI * 2);
-    ctx.fillStyle = "#fde047";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = "#fef9c3";
-    ctx.stroke();
-  }
+  drawPlayer();
 
   // Level banner
   ctx.fillStyle = "rgba(6, 18, 11, 0.75)";
