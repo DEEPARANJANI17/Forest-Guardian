@@ -305,8 +305,8 @@ function update(dt) {
     const len = Math.hypot(mx, my);
     player.x += (mx / len) * player.speed * dt;
     player.y += (my / len) * player.speed * dt;
-    player.x = Math.max(player.r + 14, Math.min(W - player.r - 14, player.x));
-    player.y = Math.max(player.r + 14, Math.min(H - player.r - 14, player.y));
+    player.x = clamp(player.x, player.r + 14, W - player.r - 14);
+    player.y = clamp(player.y, player.r + 14, H - player.r - 14);
   }
 
   // Restore water springs
