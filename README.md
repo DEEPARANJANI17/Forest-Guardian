@@ -4,6 +4,12 @@
 **Difficulty:** Hard  
 **Core Mechanic:** Protect a forest by restoring water and planting trees.
 
+## How to Play
+1. Open `index.html` in any modern web browser.
+2. Step on dry water springs (grey circles) to restore water (blue).
+3. Step on empty soil spots (brown circles) to plant trees (green).
+4. Dodge moving blockers and finish before the timer ends!
+
 ## Controls
 - **WASD / Arrow Keys**: Move
 - **P**: Pause / Resume
