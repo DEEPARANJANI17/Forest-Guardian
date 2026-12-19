@@ -397,6 +397,24 @@ function updateHUD() {
   hudScore.textContent = `${score}`;
 }
 
+function drawSprings() {
+  for (const s of springs) {
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+    ctx.fillStyle = s.restored ? "#38bdf8" : "#475569";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = s.restored ? "#bae6fd" : "#94a3b8";
+    ctx.stroke();
+
+    // Inner water ripple
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, s.r * 0.45, 0, Math.PI * 2);
+    ctx.fillStyle = s.restored ? "#e0f2fe" : "#64748b";
+    ctx.fill();
+  }
+}
+
 function draw() {
   // Forest ground
   ctx.fillStyle = "#0e2215";
