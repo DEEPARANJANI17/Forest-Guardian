@@ -435,6 +435,16 @@ function drawTrees() {
   }
 }
 
+function drawBlockers() {
+  for (const b of blockers) {
+    ctx.fillStyle = "#ef4444";
+    ctx.fillRect(b.x, b.y, b.w, b.h);
+    ctx.strokeStyle = "#fecaca";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(b.x, b.y, b.w, b.h);
+  }
+}
+
 function draw() {
   // Forest ground
   ctx.fillStyle = "#0e2215";
