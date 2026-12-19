@@ -440,6 +440,13 @@ function draw() {
     ctx.lineWidth = 3;
     ctx.strokeStyle = t.planted ? "#bbf7d0" : "#b45309";
     ctx.stroke();
+
+    if (t.planted) {
+      ctx.beginPath();
+      ctx.arc(t.x, t.y, t.r * 0.4, 0, Math.PI * 2);
+      ctx.fillStyle = "#dcfce7";
+      ctx.fill();
+    }
   }
 
   // Moving blockers
