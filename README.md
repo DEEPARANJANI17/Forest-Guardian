@@ -29,3 +29,6 @@
 - 6 progressive levels with simple English instructions
 - High score saved locally via `localStorage`
 - Pause (`P`), Restart (`R`), and keyboard navigation (`Enter`/`Space`)
+
+## Status
+Complete (v1.0.0) — Ready to play in any modern browser.
