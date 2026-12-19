@@ -1,0 +1,19 @@
+# G0476: Forest Guardian
+
+**Genre:** Nature  
+**Difficulty:** Hard  
+**Core Mechanic:** Protect a forest by restoring water and planting trees.
+
+## Controls
+- **WASD / Arrow Keys**: Move
+- **P**: Pause / Resume
+- **R**: Restart Level
+- **Enter / Space**: Start or Advance
+
+## Levels
+1. **Level 1: Training Glade** — No timer! Restore 2 water springs and plant 3 trees.
+2. **Level 2: Moving Logs** — Moving blockers and a countdown timer.
+3. **Level 3: Dry Riverbed** — 3 water springs, 4 trees, and vertical blockers.
+4. **Level 4: Windy Valley** — Faster blockers, 3 springs, and 5 trees.
+5. **Level 5: Scorched Ridge** — 4 springs, 5 trees, and 4 moving blockers.
+6. **Level 6: Heart of the Forest** — Final challenge with 4 springs, 6 trees, and 4 fast blockers.
