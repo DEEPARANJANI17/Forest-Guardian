@@ -2,6 +2,7 @@
 
 **Genre:** Nature  
 **Difficulty:** Hard  
+**Implementation:** Single-screen 2D HTML5 Canvas & JavaScript  
 **Core Mechanic:** Protect a forest by restoring water and planting trees.
 
 ## How to Play
