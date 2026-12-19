@@ -247,6 +247,10 @@ function showOverlay(title, subtitle, instructions, buttonText) {
   overlay.classList.remove("hidden");
 }
 
+function clamp(val, min, max) {
+  return Math.max(min, Math.min(max, val));
+}
+
 function circleRectCollide(cx, cy, cr, rect) {
   const closestX = Math.max(rect.x, Math.min(cx, rect.x + rect.w));
   const closestY = Math.max(rect.y, Math.min(cy, rect.y + rect.h));
