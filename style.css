@@ -54,6 +54,15 @@ body {
   border-radius: 6px;
 }
 
+.badge-diff {
+  background: #ef4444;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
 .hud-title h1 {
   font-size: 1.1rem;
   font-weight: 700;
