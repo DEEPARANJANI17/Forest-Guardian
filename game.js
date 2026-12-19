@@ -415,6 +415,25 @@ function drawSprings() {
   }
 }
 
+function drawTrees() {
+  for (const t of trees) {
+    ctx.beginPath();
+    ctx.arc(t.x, t.y, t.r, 0, Math.PI * 2);
+    ctx.fillStyle = t.planted ? "#22c55e" : "#78350f";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = t.planted ? "#bbf7d0" : "#b45309";
+    ctx.stroke();
+
+    if (t.planted) {
+      ctx.beginPath();
+      ctx.arc(t.x, t.y, t.r * 0.4, 0, Math.PI * 2);
+      ctx.fillStyle = "#dcfce7";
+      ctx.fill();
+    }
+  }
+}
+
 function draw() {
   // Forest ground
   ctx.fillStyle = "#0e2215";
