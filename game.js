@@ -252,8 +252,8 @@ function clamp(val, min, max) {
 }
 
 function circleRectCollide(cx, cy, cr, rect) {
-  const closestX = Math.max(rect.x, Math.min(cx, rect.x + rect.w));
-  const closestY = Math.max(rect.y, Math.min(cy, rect.y + rect.h));
+  const closestX = clamp(cx, rect.x, rect.x + rect.w);
+  const closestY = clamp(cy, rect.y, rect.y + rect.h);
   const dx = cx - closestX;
   const dy = cy - closestY;
   return dx * dx + dy * dy < cr * cr;
