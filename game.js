@@ -517,11 +517,7 @@ function draw() {
   drawPlayer();
 
   // Level banner
-  ctx.fillStyle = "rgba(6, 18, 11, 0.75)";
-  ctx.fillRect(14, 14, 270, 28);
-  ctx.fillStyle = "#86efac";
-  ctx.font = "bold 13px system-ui, sans-serif";
-  ctx.fillText(LEVELS[currentLevelIndex].name, 22, 33);
+  drawLevelBanner();
 }
 
 let lastTime = performance.now();
