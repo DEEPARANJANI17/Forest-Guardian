@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G0476: Forest Guardian</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="hud-bar">
+      <div class="hud-title">
+        <span class="badge">G0476</span>
+        <h1>Forest Guardian</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat"><span class="label">Level:</span> <span id="hud-level">1 / 6</span></div>
+        <div class="stat"><span class="label">Trees:</span> <span id="hud-trees">0 / 0</span></div>
+        <div class="stat"><span class="label">Water:</span> <span id="hud-water">0 / 0</span></div>
+        <div class="stat"><span class="label">Time:</span> <span id="hud-time">--</span></div>
+        <div class="stat"><span class="label">Lives:</span> <span id="hud-lives">3</span></div>
+        <div class="stat"><span class="label">Score:</span> <span id="hud-score">0</span></div>
+      </div>
+      <button id="btn-restart" class="btn-restart" title="Restart Level">Restart</button>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="800" height="520" aria-label="Forest Guardian 2D Game Canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">Forest Guardian</h2>
+          <p id="overlay-subtitle">Protect the forest by restoring water and planting trees!</p>
+          <p id="overlay-instructions" class="instructions">
+            Use <strong>WASD</strong> or <strong>Arrow Keys</strong> to move.<br />
+            Step on <strong>dry water springs</strong> to restore water, then step on <strong>empty soil spots</strong> to plant trees.<br />
+            Avoid moving blockers and finish before time runs out!
+          </p>
+          <button id="btn-action" class="btn-primary">Start Game</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-hint">
+      <span>Move: <strong>WASD</strong> or <strong>Arrow Keys</strong></span>
+      <span>•</span>
+      <span>Pause: <strong>P</strong></span>
+      <span>•</span>
+      <span>Restart: <strong>R</strong></span>
+      <span>•</span>
+      <span>Goal: Restore all water springs and plant all trees!</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
