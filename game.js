@@ -331,11 +331,11 @@ function update(dt) {
     b.y += b.vy * dt;
     if (b.x < 16 || b.x + b.w > W - 16) {
       b.vx *= -1;
-      b.x = Math.max(16, Math.min(W - 16 - b.w, b.x));
+      b.x = clamp(b.x, 16, W - 16 - b.w);
     }
     if (b.y < 16 || b.y + b.h > H - 16) {
       b.vy *= -1;
-      b.y = Math.max(16, Math.min(H - 16 - b.h, b.y));
+      b.y = clamp(b.y, 16, H - 16 - b.h);
     }
 
     if (invulnTimer <= 0 && circleRectCollide(player.x, player.y, player.r, b)) {
