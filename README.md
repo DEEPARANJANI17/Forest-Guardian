@@ -24,3 +24,8 @@
 4. **Level 4: Windy Valley** — Faster blockers, 3 springs, and 5 trees.
 5. **Level 5: Scorched Ridge** — 4 springs, 5 trees, and 4 moving blockers.
 6. **Level 6: Heart of the Forest** — Final challenge with 4 springs, 6 trees, and 4 fast blockers.
+
+## Features
+- 6 progressive levels with simple English instructions
+- High score saved locally via `localStorage`
+- Pause (`P`), Restart (`R`), and keyboard navigation (`Enter`/`Space`)
