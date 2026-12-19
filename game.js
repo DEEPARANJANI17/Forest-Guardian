@@ -502,6 +502,14 @@ function loop(now) {
   update(dt);
   draw();
   requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Protect the forest by restoring water and planting trees! (Best: ${bestScore})`;
+}
 }
 
 requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Protect the forest by restoring water and planting trees! (Best: ${bestScore})`;
+}
