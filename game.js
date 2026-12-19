@@ -276,6 +276,15 @@ function update(dt) {
 
   if (invulnTimer > 0) invulnTimer -= dt;
 
+  // Player aura
+  const pGrad = ctx.createRadialGradient(player.x, player.y, 4, player.x, player.y, 55);
+  pGrad.addColorStop(0, "rgba(253, 224, 71, 0.25)");
+  pGrad.addColorStop(1, "rgba(253, 224, 71, 0)");
+  ctx.fillStyle = pGrad;
+  ctx.beginPath();
+  ctx.arc(player.x, player.y, 55, 0, Math.PI * 2);
+  ctx.fill();
+
   // Player movement
   let mx = 0;
   let my = 0;
@@ -457,6 +466,15 @@ function draw() {
     ctx.lineWidth = 2;
     ctx.strokeRect(b.x, b.y, b.w, b.h);
   }
+
+  // Player aura
+  const pGrad = ctx.createRadialGradient(player.x, player.y, 4, player.x, player.y, 55);
+  pGrad.addColorStop(0, "rgba(253, 224, 71, 0.25)");
+  pGrad.addColorStop(1, "rgba(253, 224, 71, 0)");
+  ctx.fillStyle = pGrad;
+  ctx.beginPath();
+  ctx.arc(player.x, player.y, 55, 0, Math.PI * 2);
+  ctx.fill();
 
   // Player
   if (invulnTimer <= 0 || Math.floor(invulnTimer * 10) % 2 === 0) {
